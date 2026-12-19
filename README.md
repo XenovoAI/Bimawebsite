@@ -1,4 +1,4 @@
-﻿# Beema Partners Sehore
+# Beema Partners Sehore
 
 Static, mobile-first insurance enquiry website. No build or server-side dependencies.
 
@@ -44,4 +44,4 @@ Project: beema-partners-sehore. This folder is linked through `.vercel/` (not co
 
 Brand promise: BEEMA PARTNERS — Built for Agents. Designed for Growth. Your Trusted Partner in Insurance Distribution. Trust. Support. Growth.
 
-The homepage includes the classic grouped insurance selector, third-party enquiry cards, assistance shortcuts and a compact 42-company logo directory. Logos are served from local assets; provenance is recorded in assets/insurers/sources.json. Original image downloads and research pages are excluded from Git and deployment. The additional office contact is +91 73546 75529.
+The homepage includes the classic grouped insurance selector, third-party enquiry cards, assistance shortcuts and a compact 42-company logo directory. Logos are served from local assets; provenance is recorded in assets/insurers/sources.json. Original image downloads and research pages are excluded from Git and deployment. Kunal Vishwakarma: +91 73546 75529. Contact email: BEEMAPARTNERS@GMAIL.COM.
