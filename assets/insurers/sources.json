@@ -1,0 +1,254 @@
+[
+  {
+    "id": "aditya-birla-health",
+    "name": "Aditya Birla Capital",
+    "file": "assets/insurers/aditya-birla-capital.svg",
+    "source": "https://www.adityabirlacapital.com/-/media/ABCCorp/data/media/img/newlogo.ashx"
+  },
+  {
+    "id": "aditya-birla-life",
+    "name": "Aditya Birla Sun Life",
+    "file": "assets/insurers/aditya-birla-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/AdityaBirla.jpg"
+  },
+  {
+    "id": "ageas-federal",
+    "name": "Ageas Federal Life",
+    "file": "assets/insurers/ageas-federal.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/AGEAS_LOGO.jpg"
+  },
+  {
+    "id": "axis-max",
+    "name": "Axis Max Life",
+    "file": "assets/insurers/axis-max.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/axis_maxlife.jpg"
+  },
+  {
+    "id": "bajaj-general",
+    "name": "Bajaj General",
+    "file": "assets/insurers/bajaj-general.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/Bajaj_General_Logo.jpg"
+  },
+  {
+    "id": "bajaj-life",
+    "name": "Bajaj Life",
+    "file": "assets/insurers/bajaj-life.svg",
+    "source": "https://www.bajajlifeinsurance.com/content/dam/balic-web/images/home-banners/Bajaj-brand-logo-2.svg"
+  },
+  {
+    "id": "bandhan-life",
+    "name": "Bandhan Life",
+    "file": "assets/insurers/bandhan-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/Bandhan_Life_Logo.jpg"
+  },
+  {
+    "id": "bharti-axa",
+    "name": "Bharti AXA Life",
+    "file": "assets/insurers/bharti-axa.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/Bharti%20axa%20Logo.jpg"
+  },
+  {
+    "id": "care-health",
+    "name": "Care Health",
+    "file": "assets/insurers/care-health.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/care.png"
+  },
+  {
+    "id": "chola-ms",
+    "name": "Chola MS",
+    "file": "assets/insurers/chola-ms.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/chola_ms.png"
+  },
+  {
+    "id": "digit-life",
+    "name": "Digit Life",
+    "file": "assets/insurers/digit-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/go_digit_logo.jpg"
+  },
+  {
+    "id": "generali-central",
+    "name": "Generali Central",
+    "file": "assets/insurers/generali-central.svg",
+    "source": "https://assets.generalicentralinsurance.com/strapi/logo_72d6e11374.svg"
+  },
+  {
+    "id": "digit-general",
+    "name": "Digit General",
+    "file": "assets/insurers/digit-general.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/digit.png"
+  },
+  {
+    "id": "hdfc-life",
+    "name": "HDFC Life",
+    "file": "assets/insurers/hdfc-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/hdfclife_logo.jpg"
+  },
+  {
+    "id": "hdfc-ergo",
+    "name": "HDFC ERGO",
+    "file": "assets/insurers/hdfc-ergo.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/hdfc.png"
+  },
+  {
+    "id": "icici-lombard",
+    "name": "ICICI Lombard",
+    "file": "assets/insurers/icici-lombard.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/icici%20lombard.png"
+  },
+  {
+    "id": "iffco-tokio",
+    "name": "IFFCO Tokio",
+    "file": "assets/insurers/iffco-tokio.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/iffco%20tokio.png"
+  },
+  {
+    "id": "indusind-general",
+    "name": "IndusInd General",
+    "file": "assets/insurers/indusind-general.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/indusland.png"
+  },
+  {
+    "id": "liberty-general",
+    "name": "Liberty General",
+    "file": "assets/insurers/liberty-general.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/liberty%20general.png"
+  },
+  {
+    "id": "lic",
+    "name": "LIC",
+    "file": "assets/insurers/lic.svg",
+    "source": "https://licindia.in/documents/d/guest/lic_log_updated"
+  },
+  {
+    "id": "magma-general",
+    "name": "Magma General",
+    "file": "assets/insurers/magma-general.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/magma%20hdi%20general.png"
+  },
+  {
+    "id": "manipal-cigna",
+    "name": "ManipalCigna",
+    "file": "assets/insurers/manipal-cigna.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/manipal%20cigna.png"
+  },
+  {
+    "id": "national-insurance",
+    "name": "National Insurance",
+    "file": "assets/insurers/national-insurance.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/national%20insurance%20company.png"
+  },
+  {
+    "id": "new-india",
+    "name": "New India Assurance",
+    "file": "assets/insurers/new-india.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/the%20new%20india%20assurance%20co.png"
+  },
+  {
+    "id": "niva-bupa",
+    "name": "Niva Bupa",
+    "file": "assets/insurers/niva-bupa.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/niva%20bupa.png"
+  },
+  {
+    "id": "oriental-insurance",
+    "name": "Oriental Insurance",
+    "file": "assets/insurers/oriental-insurance.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/oriental%20insurance.png"
+  },
+  {
+    "id": "pnb-metlife",
+    "name": "PNB MetLife",
+    "file": "assets/insurers/pnb-metlife.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/PNB%20MetLife%20logo.jpg"
+  },
+  {
+    "id": "raheja-qbe",
+    "name": "Raheja QBE",
+    "file": "assets/insurers/raheja-qbe.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/raheja%20qbe.png"
+  },
+  {
+    "id": "royal-sundaram",
+    "name": "Royal Sundaram",
+    "file": "assets/insurers/royal-sundaram.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/royal%20sundaram_new.png"
+  },
+  {
+    "id": "sbi-general",
+    "name": "SBI General",
+    "file": "assets/insurers/sbi-general.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/sbi%20general.png"
+  },
+  {
+    "id": "sbi-life",
+    "name": "SBI Life",
+    "file": "assets/insurers/sbi-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/Sbi_logo.png"
+  },
+  {
+    "id": "shriram-general",
+    "name": "Shriram General",
+    "file": "assets/insurers/shriram-general.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/Shriram%20general.png"
+  },
+  {
+    "id": "shriram-life",
+    "name": "Shriram Life",
+    "file": "assets/insurers/shriram-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/Shriram_logo.png"
+  },
+  {
+    "id": "star-health",
+    "name": "Star Health",
+    "file": "assets/insurers/star-health.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/star.png"
+  },
+  {
+    "id": "sud-life",
+    "name": "SUD Life",
+    "file": "assets/insurers/sud-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/SUD_Life_Logo.jpg"
+  },
+  {
+    "id": "tata-aia",
+    "name": "TATA AIA Life",
+    "file": "assets/insurers/tata-aia.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/Tata.jpg"
+  },
+  {
+    "id": "tata-aig",
+    "name": "TATA AIG",
+    "file": "assets/insurers/tata-aig.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/tata%20aig.png"
+  },
+  {
+    "id": "united-india",
+    "name": "United India",
+    "file": "assets/insurers/united-india.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/united%20india.png"
+  },
+  {
+    "id": "universal-sompo",
+    "name": "Universal Sompo",
+    "file": "assets/insurers/universal-sompo.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/usgi.png"
+  },
+  {
+    "id": "zuno",
+    "name": "Zuno",
+    "file": "assets/insurers/zuno.svg",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/zuno.svg"
+  },
+  {
+    "id": "zurich-kotak",
+    "name": "Zurich Kotak",
+    "file": "assets/insurers/zurich-kotak.webp",
+    "source": "https://www.gicouncil.in/Images/alt-comp-logos/kotak%20general.png"
+  },
+  {
+    "id": "kotak-life",
+    "name": "Kotak Life",
+    "file": "assets/insurers/kotak-life.webp",
+    "source": "https://www.lifeinscouncil.org/images/company_logo/Logo%20Kotak%20Life.png"
+  }
+]

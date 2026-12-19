@@ -1,0 +1,15 @@
+.vercel/
+node_modules/
+.env
+.env.*
+*.zip
+.vercel
+
+# Local research downloads and source artwork; optimized logos are versioned.
+*-source.tmp
+assets/insurers/*.png
+assets/insurers/*.jpg
+assets/insurers/*.gif
+.agents/
+.codex/
+.aws/

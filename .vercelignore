@@ -1,0 +1,19 @@
+.git
+.vercel
+node_modules
+.agents
+.codex
+.aws
+.env
+.env.*
+*.zip
+README.md
+verify.cjs
+package-lock.json
+
+# Source artwork is retained locally; only optimized logos are deployed.
+assets/insurers/*.png
+assets/insurers/*.jpg
+insurer-source.tmp
+assets/insurers/*.gif
+life-source.tmp
