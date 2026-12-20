@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://beema-partners-sehore.vercel.app/sitemap.xml
+Sitemap: https://shridevkripaassociates.in/sitemap.xml

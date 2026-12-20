@@ -45,3 +45,8 @@ Project: beema-partners-sehore. This folder is linked through `.vercel/` (not co
 Brand promise: BEEMA PARTNERS — Built for Agents. Designed for Growth. Your Trusted Partner in Insurance Distribution. Trust. Support. Growth.
 
 The homepage includes the classic grouped insurance selector, third-party enquiry cards, assistance shortcuts and a compact 42-company logo directory. Logos are served from local assets; provenance is recorded in assets/insurers/sources.json. Original image downloads and research pages are excluded from Git and deployment. Kunal Vishwakarma: +91 73546 75529. Contact email: BEEMAPARTNERS@GMAIL.COM.
+
+
+## Main domain update
+
+The intended main domain is https://shridevkripaassociates.in. It and www.shridevkripaassociates.in are added to the Vercel project. Canonical, Open Graph, structured-data, robots and sitemap URLs use this domain. GoDaddy DNS must retain the root A record 76.76.21.21 and remove conflicting root A records 3.33.130.190 and 15.197.148.33. The existing www CNAME to shridevkripaassociates.in may stay. The Vercel fallback address remains https://beema-partners-sehore.vercel.app.
